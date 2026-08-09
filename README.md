@@ -8,7 +8,9 @@ python spam_checker.py
 
 ---
 
-## 📋 Requirements
+
+## 📋 RequirementsNick Saraev
+
 
 - Windows 10 or 11
 - Python installed ([download here](https://www.python.org/downloads/))
