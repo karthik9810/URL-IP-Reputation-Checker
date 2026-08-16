@@ -1,4 +1,3 @@
-
 # URL-IP-Reputation-Checker
 
 python spam_checker.py
@@ -128,3 +127,4 @@ This tool uses heuristic analysis for **educational purposes**. Always cross-ref
 ---
 
 Made with 🛡️ Python + Rich
+
